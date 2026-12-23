@@ -22,5 +22,4 @@ jobs:
           args: >-
             --verbose
             --no-progress
-            --exclude-mail
             './**/*.md'
