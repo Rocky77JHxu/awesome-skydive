@@ -67,6 +67,7 @@ These projects recreate the real-time screen, voice, planning, execution, and sa
 
 - [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) — Full-duplex desktop-agent research project with macOS, Windows, and Android support, multiple real-time model backends, and the Skydive-Arena and OSWorld-Verified evaluation materials.
 - [OSWorld](https://github.com/xlang-ai/OSWorld) — General computer-use benchmark for evaluating agents on realistic desktop tasks.
+- [sunggukcha/tickcua](https://github.com/sunggukcha/tickcua) — Browser demo and evaluation resources for a screen agent that tracks brief alerts and clicks the right report after a job list reorders. Limited to four commands on a fixed-column interface.
 - [WorkArena](https://github.com/ServiceNow/WorkArena) — Browser and enterprise-workflow benchmark that can complement desktop-agent evaluations.
 
 ## Selection criteria
